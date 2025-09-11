@@ -1,22 +1,75 @@
 body{
-    background-color: #000000;
+    background-color: #c18ee2d0;
+
 }
 .container{
-    background-color: #9e2727;
-    width: 960px;
+    background-color: #6a1b9a;
+    width: 960px;   
     margin: auto;
 }
 header, footer{
-    background-color: #c44a4ac2;
+    background-color: #f4f1f627;
 }
 .principal{
-    font-family: Arial, Helvetica, sans-serif, serif;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif, serif;
+}
+a{
+    color: #000000;
 }
 a:hover{
-    color: #070070;
+    color: #ba68c8;
     text-decoration: none; /*controla decoração do texto, o nome tira o sublinhado do texto ao por o mouse em cima*/
 }
 #image1{
     width: 960px;
     margin: 0 auto
+}
+nav ul {
+  list-style: none; /* remove as bolinhas da lista */
+  padding: 10px;
+  margin: auto;
+  background-color: #8e24aa;
+  text-align: center; 
+}
+
+nav ul li {
+  display: inline-block;   /* coloca os itens um do lado do outro */
+  margin-right: 20px;      
+}
+
+#imagegta, #imagehn, #imagedevour, #imagecuphead{
+    width: 100%;
+    border-radius: 25px;
+}
+
+table,tr,td{
+    width: 400px;
+    text-align: center;
+    border: 1px;
+    border-collapse: collapse;
+    margin: auto;
+}
+td{
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+tr:hover{
+    background-color:  red;
+}
+.tr1{
+    font-weight: bold;
+}
+.panun{
+    font-weight: bold;
+}
+input, textarea{
+    width: 400px;
+    padding: 10px;
+    margin: auto;
+    border: 1px solid black;
+    box-sizing: border-box;
+}
+input:focus, textarea:focus{
+    background-color: antiquewhite;
 }
